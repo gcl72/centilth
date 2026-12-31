@@ -138,3 +138,5 @@ article p a[href^="/blog/"], article li a[href^="/blog/"] { font-weight: 700; }
 @media (max-width: 700px) { .post.big h2 { font-size: 23px; } .post h3, .rel .post h3 { font-size: 20px; } }
 @media (prefers-reduced-motion: reduce) { .post, .post .pic img { transition: none; } .post:hover, .post:hover .pic img { transform: none; } }
 @media (min-width: 701px) and (max-width: 899px) { .post.big h2 { font-size: 27px; } .post.big p { font-size: 17px; } }
+.row { justify-content: flex-end; margin-top: 28px; }
+@media (max-width: 700px) { .row { display: none; } .post.big { margin-bottom: 20px; } }
