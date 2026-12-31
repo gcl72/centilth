@@ -75,7 +75,7 @@ summary h3 { font-size: 17px; margin: 0; } summary::after { content: '+'; font-s
 .post { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); overflow: hidden; color: var(--text); text-decoration: none; }
 .post img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .35s; } .post:hover img { transform: scale(1.025); } .post .pic { overflow: hidden; }
 .post .txt { padding: 20px 22px 22px; display: flex; flex-direction: column; align-items: flex-start; flex: 1; } .post h2, .post h3 { font-size: 19px; line-height: 1.35; margin: 12px 0 8px; } .post:hover h2, .post:hover h3 { color: var(--accent); }
-.post p { font-size: 15px; line-height: 1.55; color: var(--muted); margin: 0 0 14px; } .post .meta { margin-top: auto; }
+.post p { font-size: 15px; line-height: 1.55; color: var(--muted); margin: 0; }
 .row { display: flex; align-items: center; justify-content: space-between; margin: 48px 0 16px; } .row h2 { margin: 0; }
 .arrows { display: flex; gap: 8px; } .arrows button { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--accent); font: 600 18px/1 Inter, system-ui, sans-serif; cursor: pointer; } .arrows button:disabled { opacity: .35; cursor: default; }
 .carousel { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -24px; padding: 4px 24px 24px; scroll-padding: 0 24px; } .carousel::-webkit-scrollbar { display: none; }
