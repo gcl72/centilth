@@ -103,3 +103,8 @@ article p a[href^="/blog/"], article li a[href^="/blog/"] { font-weight: 700; }
 /* Imágenes y tablas centradas en la caja del artículo */
 .tabla, .tabla.s, .cap { margin-left: auto; margin-right: auto; } .tabla figcaption, .cap figcaption { text-align: center; text-wrap: balance; } .cap figcaption { max-width: 52ch; margin-left: auto; margin-right: auto; }
 @media (min-width: 600px) and (max-width: 1289px) { .cap { max-width: 600px; } }
+/* En el móvil, los artículos van uno debajo de otro, sin deslizar de lado */
+@media (max-width: 700px) {
+  .carousel { display: grid; grid-template-columns: 1fr; gap: 20px; overflow: visible; margin: 0; padding: 0; }
+  .carousel .post { width: auto; min-width: 0; max-width: none; } .arrows { display: none !important; }
+}
