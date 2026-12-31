@@ -21,3 +21,5 @@ table { table-layout: fixed; word-break: break-word; overflow-wrap: anywhere; }
   h1 { font-size: 23px; }
   table { font-size: 12.5px; } td, th { padding: 6px 5px; }
 }
+/* Selector de idioma de los textos legales */
+nav.langs { margin-top: -8px; font-size: 13px; } nav.langs a { padding: 4px 0; } nav.langs a:not(.on) { color: var(--muted); }
