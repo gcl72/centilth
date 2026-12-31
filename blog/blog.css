@@ -29,8 +29,7 @@ img { max-width: 100%; height: auto; }
 .top nav a:not(.btn):hover, .foot a:hover, .top nav a[aria-current] { color: var(--accent); }
 .btn { display: inline-block; background: var(--accent); color: var(--on); font-size: 14px; font-weight: 600; line-height: 1.4; text-decoration: none; padding: 11px 18px; border-radius: 10px; }
 .btn:hover { filter: brightness(1.08); }
-.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding-top: 28px; padding-bottom: 36px; font-size: 14px; color: var(--muted); }
-.foot nav { display: flex; flex-wrap: wrap; gap: 6px 20px; } .line { border-top: 1px solid var(--line); }
+.line { border-top: 1px solid var(--line); }
 main { padding-top: 32px; padding-bottom: 64px; }
 
 /* Artículo: caja de 900 px */
@@ -107,4 +106,20 @@ article p a[href^="/blog/"], article li a[href^="/blog/"] { font-weight: 700; }
 @media (max-width: 700px) {
   .carousel { display: grid; grid-template-columns: 1fr; gap: 20px; overflow: visible; margin: 0; padding: 0; }
   .carousel .post { width: auto; min-width: 0; max-width: none; } .arrows { display: none !important; }
+}
+/* Pie: marca, enlaces en columnas con títulos centrados y año, igual que en la portada */
+.foot { padding-top: 44px; padding-bottom: 32px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.foot-top { display: flex; justify-content: space-between; gap: 40px 64px; }
+.foot .brand { color: var(--text); font-size: 20px; gap: 12px; } .foot p { margin: 0; } .foot .foot-about p { margin-top: 12px; }
+.foot-cols { display: flex; gap: 72px; } .foot-cols > div { display: flex; flex-direction: column; align-items: center; text-align: center; min-width: 96px; }
+.foot .foot-h { margin-bottom: 8px; font-size: 14px; font-weight: 700; color: var(--text); }
+.foot-cols a { display: flex; align-items: center; min-height: 36px; font-weight: 500; }
+.foot .foot-end { margin-top: 36px; padding: 20px 64px 0 0; border-top: 1px solid var(--line); font-size: 13.5px; }
+@media (max-width: 760px) {
+  .foot { padding-top: 32px; padding-bottom: calc(28px + env(safe-area-inset-bottom)); }
+  .foot-top { flex-direction: column; gap: 32px; } .foot-about { text-align: center; } .foot .brand { justify-content: center; }
+  .foot-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 24px; }
+  .foot-cols a { min-height: 44px; font-size: 16px; } .foot .foot-h { margin-bottom: 4px; font-size: 15px; }
+  .foot-cols .foot-law { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; justify-items: center; } .foot-law .foot-h { grid-column: 1 / -1; }
+  .foot .foot-end { margin-top: 24px; padding: 20px 56px 0; text-align: center; }
 }
