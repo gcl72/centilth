@@ -100,3 +100,6 @@ summary h3 { font-size: 17px; margin: 0; } summary::after { content: '+'; font-s
 article p a[href^="/blog/"], article li a[href^="/blog/"] { font-weight: 700; }
 /* Tarjetas de la app dentro del texto */
 .cap { margin: 28px 0; max-width: 560px; } .cap img { display: block; width: 100%; border-radius: 16px; border: 1px solid var(--line); } .cap figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+/* Imágenes y tablas centradas en la caja del artículo */
+.tabla, .tabla.s, .cap { margin-left: auto; margin-right: auto; } .tabla figcaption, .cap figcaption { text-align: center; text-wrap: balance; } .cap figcaption { max-width: 52ch; margin-left: auto; margin-right: auto; }
+@media (min-width: 600px) and (max-width: 1289px) { .cap { max-width: 600px; } }
